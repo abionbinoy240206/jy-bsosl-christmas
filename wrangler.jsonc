@@ -1,0 +1,9 @@
+{
+  "name": "jyfeliznavidad",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "kv_namespaces": [
+    { "binding": "SCORES", "id": "b939391071294bd29ff820ba6fded41e" }
+  ]
+}
